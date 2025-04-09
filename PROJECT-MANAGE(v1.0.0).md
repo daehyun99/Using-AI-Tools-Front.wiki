@@ -16,7 +16,7 @@
 - 실행 버튼
 
 # 설계
-![v1](/images/v1.PNG)
+![v1](https://github.com/daehyun99/Using-AI-Tools-Front/blob/main/images/v1.PNG)
 
 # 개발
 - 프론트엔드 : 바이브 코딩
