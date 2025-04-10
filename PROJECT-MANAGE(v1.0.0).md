@@ -4,14 +4,26 @@
 - MVP
 
 # 요구사항 분석 & 기획
+## 요구사항 분석
+- [가정] 번역된 논문을 읽으면, 사용자의 학습 효율이 향상될 것이다.
+- 해당 서비스 이용자는 번역된 논문을 얻을 수 있다.
+- 프롬프팅을 활용해서, 논문 번역 품질을 향상시킬 수 있을 것이다. ([관련 이슈](https://github.com/daehyun99/Using-AI-Tools/issues/18))
+- 구글 설문을 활용해서, 사용자의 수요 및 개선점을 확인할 수 있을 것이다.
+- 메일 계정 당 무료 번역 횟수를 1회로 제한하고, 구글 설문에 응답 시 무료 번역 3회를 제공한다.
+
 ## 기획
-- 일일 OpenAI API 무료 사용량 제한 (토큰) : 
+- 일일 OpenAI API 무료 사용량 제한(토큰)에 따른, 번역할 수 있는 논문의 갯수(페이지 수) : `확인 필요`
 ```
 Get free usage of up to 250 thousand tokens per day across gpt-4.5-preview, gpt-4o and o1, and up to 2.5 million tokens per day across gpt-4o-mini, o1-mini and o3-mini on traffic shared with OpenAI through April 30, 2025. Usage beyond these limits, as well as usage for other models, will be billed at standard rates. 
 ```
 - 메일 일일 전송 한도 : 500회 ([Gmail 전송 한도](https://support.google.com/a/answer/166852?hl=ko))
 - 메일 계정 당 무료 번역 횟수 제한 : 1회
+- 기본으로 제공하는 번역 논문 리스트 작성 필요
 
+| 논문 정보 | 프롬프트 버전 | 번역 엔진 |
+| --- | --- | --- |
+| Attentions Is All You Need | - | DeepL |
+| Attentions Is All You Need | - | GPT-4o |
 
 ## 프론트엔드
 - E-mail 입력 칸
