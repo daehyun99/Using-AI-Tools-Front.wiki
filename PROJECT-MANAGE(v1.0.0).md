@@ -1,19 +1,35 @@
-### 프론트엔드
+### Translate
 - 프로젝트 기간 : 2025-04-10 ~ 2025-04-13
 - [v1.0.0](https://github.com/daehyun99/Using-AI-Tools-Front/milestone/1)
 - MVP
 
 # 요구사항 분석 & 기획
-## Speech2Text
-- E-mail 입력 칸
-- Youtube URL 입력 칸
-- 실행 버튼
+## 기획
+- 일일 OpenAI API 사용량 제한 (토큰) : 
+```
+Get free usage of up to 250 thousand tokens per day across gpt-4.5-preview, gpt-4o and o1, and up to 2.5 million tokens per day across gpt-4o-mini, o1-mini and o3-mini on traffic shared with OpenAI through April 30, 2025. Usage beyond these limits, as well as usage for other models, will be billed at standard rates. 
+```
+- 메일 일일 전송 한도 : 500회 ([Gmail 전송 한도](https://support.google.com/a/answer/166852?hl=ko))
+- 메일 계정 당 무료 번역 횟수 제한 : 1회
 
-## Translate
+
+## 프론트엔드
 - E-mail 입력 칸
 - PDF 파일 업로드 버튼
-- 번역 엔진 선택 라디오 버튼 (deepL, Openai)
 - 실행 버튼
+    - 성공 메시지 : `[Success] 요청이 완료되었습니다. 메일을 확인해주세요. (번역에는 3 ~ 5분 정도 소요됩니다)`
+    - 실패 메시지 : `[Fail] 메일 일일 전송 한도 초과 (서비스 문제)`
+    - 실패 메시지 : `[Fail] 메일 무료 번역 횟수 초과 (서비스 문제)`
+    - 실패 메시지 : `[Fail] OpenAI API 토큰 제한 (서비스 문제)`
+    - 실패 메시지 : `[Fail] 잘못 된 파일 형식 (PDF만 가능)`
+    - 실패 메시지 : `[Fail] 잘못된 이메일 입력`
+    - 실패 메시지 : `[Fail] 파일 업로드 필요`
+    - 실패 메시지 : `[Fail] 이메일 입력 필요`
+
+
+## 백엔드
+- 메일 전송 기록 DB에 저장
+- 번역 전, 메일 주소 확인 쿼리 추가
 
 # 설계
 ![v1](https://github.com/daehyun99/Using-AI-Tools-Front/blob/main/images/v1.PNG)
@@ -28,7 +44,7 @@
 - GCP or Ngrock
 
 # 유지보수 & 사용자 피드백 반영
-- None
+- 구글 설문 폼
 
 ## Reference
 - None
