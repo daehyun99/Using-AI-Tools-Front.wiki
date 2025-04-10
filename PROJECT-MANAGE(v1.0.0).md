@@ -5,7 +5,7 @@
 
 # 요구사항 분석 & 기획
 ## 기획
-- 일일 OpenAI API 사용량 제한 (토큰) : 
+- 일일 OpenAI API 무료 사용량 제한 (토큰) : 
 ```
 Get free usage of up to 250 thousand tokens per day across gpt-4.5-preview, gpt-4o and o1, and up to 2.5 million tokens per day across gpt-4o-mini, o1-mini and o3-mini on traffic shared with OpenAI through April 30, 2025. Usage beyond these limits, as well as usage for other models, will be billed at standard rates. 
 ```
