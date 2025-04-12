@@ -1,5 +1,5 @@
 ### Translate
-- 프로젝트 기간 : 2025-04-10 ~ 2025-04-13
+- 수행 기간 : 2025.04월 중
 - [v1.0.0](https://github.com/daehyun99/Using-AI-Tools-Front/milestone/1)
 - MVP
 
