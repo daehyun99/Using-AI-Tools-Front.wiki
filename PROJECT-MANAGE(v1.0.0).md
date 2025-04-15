@@ -14,16 +14,25 @@
 ## 기획
 - 일일 OpenAI API 무료 사용량 제한(토큰)에 따른, 번역할 수 있는 논문의 갯수(페이지 수) : `확인 필요`
 ```
-Get free usage of up to 250 thousand tokens per day across gpt-4.5-preview, gpt-4o and o1, and up to 2.5 million tokens per day across gpt-4o-mini, o1-mini and o3-mini on traffic shared with OpenAI through April 30, 2025. Usage beyond these limits, as well as usage for other models, will be billed at standard rates. 
+You're eligible for free daily usage on traffic shared with OpenAI through April 30, 2025.
+
+Up to 250 thousand tokens per day across gpt-4.5-preview, gpt-4.1, gpt-4o and o1
+Up to 2.5 million tokens per day across gpt-4.1-mini, gpt-4.1-nano, gpt-4o-mini, o1-mini and o3-mini
+Usage beyond these limits, as well as usage for other models, will be billed at standard rates. Some limitations apply. 
 ```
 - 메일 일일 전송 한도 : 500회 ([Gmail 전송 한도](https://support.google.com/a/answer/166852?hl=ko))
 - 메일 계정 당 무료 번역 횟수 제한 : 1회
 - 기본으로 제공하는 번역 논문 리스트 작성 필요
 
-| 논문 정보 | 프롬프트 버전 | 번역 엔진 |
-| --- | --- | --- |
-| Attentions Is All You Need | - | DeepL |
-| Attentions Is All You Need | - | GPT-4o |
+| 일자 | 논문 정보 | 프롬프트 버전 | 번역 엔진1 | 번역 엔진2 |
+| --- | --- | --- | --- | --- |
+| 2024.04 | Attentions Is All You Need | - | DeepL | GPT-4o |
+| 2024.04 | BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding | - | GPT-4o | GPT-4.1 |
+| 2024.04 | RoBERTa: A Robustly Optimized BERT Pretraining Approach | - | GPT-4.1 | GPT-4.1-mini |
+| 2024.04 | ALBERT: A Lite BERT for Self-supervised Learning of Language Representations | - | GPT-4.1-mini | GPT-4.1-nano |
+| 2024.04 | Improving Language Understanding by Generative Pre-Training | - | gpt-4.5-preview | o1 |
+- LLaMA
+
 
 ## 프론트엔드
 - E-mail 입력 칸
